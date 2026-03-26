@@ -35,3 +35,11 @@ g++ -o ringBuffer ringBuffer.cpp
 g++ -std=c++17 -pthread -o producer_consumer producer_comsumer.cpp
 ./producer_consumer
 ```
+
+### virtualFunc
+用纯 C 模拟 C++ 虚函数机制。手动定义虚函数表（VTable）和虚指针（vptr），实现基类 `Animal` 与派生类 `Dog`、`Cat` 的多态调用，演示动态决议的底层原理。
+
+```bash
+gcc -o virtualFunc virtualFunc.c
+./virtualFunc
+```

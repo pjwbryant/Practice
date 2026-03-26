@@ -5,3 +5,4 @@
 parseDNS
 ringBuffer
 producer_comsumer
+virtualFunc
