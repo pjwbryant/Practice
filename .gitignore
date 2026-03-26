@@ -3,3 +3,5 @@
 
 # 可执行文件
 parseDNS
+ringBuffer
+producer_comsumer
